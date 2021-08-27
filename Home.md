@@ -12,3 +12,5 @@ By default, all Asp.Net core project templates include Kestrel webserver when we
 * Kestrel is cross platform, runs in Windows, LINUX and Mac.
 
 * Kestrel webserver supports SSL.
+
+[How to launch different browsers from VS Code for debugging ASP.NET Core](https://dotnetthoughts.net/launching-different-browser-from-vscode/)
