@@ -16,3 +16,5 @@ By default, all Asp.Net core project templates include Kestrel webserver when we
 [How to launch different browsers from VS Code for debugging ASP.NET Core](https://dotnetthoughts.net/launching-different-browser-from-vscode/)
 
 Razor about [link](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-3.1)
+
+[Introduction to ASP.NET Web Programming Using the Razor Syntax (C#)](https://docs.microsoft.com/en-us/aspnet/web-pages/overview/getting-started/introducing-razor-syntax-c)
