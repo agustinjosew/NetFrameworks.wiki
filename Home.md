@@ -14,3 +14,5 @@ By default, all Asp.Net core project templates include Kestrel webserver when we
 * Kestrel webserver supports SSL.
 
 [How to launch different browsers from VS Code for debugging ASP.NET Core](https://dotnetthoughts.net/launching-different-browser-from-vscode/)
+
+Razor about [link](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-3.1)
